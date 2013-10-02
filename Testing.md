@@ -17,3 +17,5 @@ On a build bot, the story's a bit different:
 * when the tests finish, Spark closes its window
 * the test listener service listens for one of process exit, test completion, or test timeout, and kills the child process as necessary
 * the service also logs all test results to stdout, and returns an exit code based on the tests passing or failing
+
+The continuous build and testing happens on [drone.io](https://drone.io/github.com/dart-lang/spark).
