@@ -14,6 +14,10 @@ Similarly for the `deploy-test` target:
  * polymer deployed, and dart2js compiled, into `build/deploy-test-out`
  * that version of the app has our tests compiled in, and can test itself
 
+Build for Windows.
+ * Use `.\grind.cmd` batch file. `./grind.cmd deploy` and `.grind.cmd deploy-test`.
+
+
 ## Archive
 
 The `./grind archive` task will run a `deploy`, and archive the results into `dist/spark.zip`.
