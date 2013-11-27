@@ -1,6 +1,6 @@
 ## grind deploy / deploy-test
 
-Building is done using the `./grind` script. We have two main build targets, `./grind deploy` and './grind deploy-test`.
+Building is done using the `./grind` script. We have two main build targets, `./grind deploy` and `./grind deploy-test`.
 
 For the `deploy` target:
 
