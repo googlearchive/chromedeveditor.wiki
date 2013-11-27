@@ -1,4 +1,6 @@
-## grind deploy / deploy-test
+## Build / Deploy
+
+#### Linux and Mac:
 
 Building is done using the `./grind` script. We have two main build targets, `./grind deploy` and `./grind deploy-test`.
 
@@ -10,19 +12,22 @@ For the `deploy` target:
  * a fully polymerized, JavaScript compiled version of the app is available in `build/deploy-out`
 
 Similarly for the `deploy-test` target:
+
  * app copied into `build/deploy-test`
  * polymer deployed, and dart2js compiled, into `build/deploy-test-out`
  * that version of the app has our tests compiled in, and can test itself
 
-Build for Windows.
- * Use `.\grind.cmd` batch file. `./grind.cmd deploy` and `.grind.cmd deploy-test`.
-
+#### Windows:
+ * Use the `.\grind.cmd` batch file instead of the `grind` script. The build targets become, respectively, `./grind.cmd deploy` and `.grind.cmd deploy-test`.
 
 ## Archive
 
+#### Linux and Mac:
+
 The `./grind archive` task will run a `deploy`, and archive the results into `dist/spark.zip`.
 
-For Windows.
+#### Windows:
+
  * We use 7zip to make a zip file. Install [7zip](http://www.7-zip.org/download.html) first.
- * Set 7zip directory(probably C:\Program Files\7-Zip by default) to PATH environment variable. 
- * run `.\grind.cmd archive`.
+ * Add 7zip installation directory (probably "C:\Program Files\7-Zip" by default) to your PATH environment variable.
+ * Run `.\grind.cmd archive`.
