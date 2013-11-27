@@ -21,3 +21,8 @@ Build for Windows.
 ## Archive
 
 The `./grind archive` task will run a `deploy`, and archive the results into `dist/spark.zip`.
+
+For Windows.
+ * We use 7zip to make a zip file. Install [7zip](http://www.7-zip.org/download.html) first.
+ * Set 7zip directory(probably C:\Program Files\7-Zip by default) to PATH environment variable. 
+ * run `.\grind.cmd archive`.
