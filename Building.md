@@ -6,16 +6,16 @@ Building is done using the `./grind` script. We have two main build targets, `./
 
 For the `deploy` target:
 
- * a full copy of the app is made to `build/deploy`
- * a polymer deploy step is run on that copy, with the output going into `build/deploy-out`
- * dart2js is run on the results
- * a fully polymerized, JavaScript compiled version of the app is available in `build/deploy-out`
+ * A full copy of the app is made to `build/deploy`
+ * A polymer deploy step is run on that copy, with the output going into `build/deploy-out`
+ * `dart2js` is run on the results.
+ * A fully polymerized, JavaScript compiled version of the app is available in `build/deploy-out`
 
 Similarly for the `deploy-test` target:
 
- * app copied into `build/deploy-test`
- * polymer deployed, and dart2js compiled, into `build/deploy-test-out`
- * that version of the app has our tests compiled in, and can test itself
+ * App copied into `build/deploy-test`
+ * Polymer deployed, and dart2js compiled, into `build/deploy-test-out`
+ * That version of the app has our tests compiled in, and can test itself.
 
 #### Windows:
  * Use the `.\grind.cmd` batch file instead of the `grind` script. The build targets become, respectively, `./grind.cmd deploy` and `.grind.cmd deploy-test`.
