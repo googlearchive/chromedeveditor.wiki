@@ -1,3 +1,6 @@
+## New to Dart?
+ * `Spark` entirely works with `Dart`. You might want to install [Dart SDK](https://www.dartlang.org/tools/sdk/) first. 
+
 ## Build / Deploy
 
 #### Linux and Mac:
