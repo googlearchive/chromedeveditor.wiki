@@ -36,4 +36,4 @@ The `./grind archive` command will run the `deploy` step, and archive the result
 
 ##### Windows:
 
-The `./grind archive` command will run the `deploy` step, and archive the results into `dist/spark.zip`.
+The `.\grind.cmd archive` command will run the `deploy` step, and archive the results into `dist/spark.zip`.
