@@ -18,8 +18,7 @@ Anyway, the minimum required set of steps to launch Spark in Dart Editor are:
  4. Right-click ide/build.dart and select `Run`. This will copy the dependency packages from the `ide/packages` symlink (created by pub in step 2 or 3) into the `ide/app/packages` directory: this is necessary because of the current misalignment of pub's way of doing things and Chrome app requirements.
  5. Right-click `ide/app/manifest.json` and select `Run As Chrome App`. This will launch Dartium, install Spark as a Chrome app into it, and launch Spark (you will see two windows opening - Dartium and Spark). At this point, you can debug the app (set breakpoints in the Dart code, etc.).
 
-**IMPORTANT**: You should debug Spark using Dart SDK's [checked mode](https://www.dartlang.org/dart-tips/dart-tips-ep-2.html), not production mode, in order to catch problems early. To do that, after the first launch, go to `Run -> Manage Launches...`, select the launch configuration corresponding to your Spark (it will initially look something like `__MSG_app_name__ (1)...` initially, but you can change it), and do one of the following:
- * Make sure that the `Checked mode` checkbox is selected.
+**IMPORTANT**: You should debug Spark using Dart SDK's [checked mode](https://www.dartlang.org/dart-tips/dart-tips-ep-2.html), not production mode, in order to catch problems early. To do that, after the first launch, go to `Run -> Manage Launches...`, select the launch configuration corresponding to your Spark (it will initially look something like `__MSG_app_name__ (1)...` initially, but you can change it), and make sure that the `Checked mode` checkbox is selected.
 
 **NOTE**: Dart Editor's Run button/menu/shortcut are context dependent by default: they will launch different things depending on what kind of file you currently have opened. It might be a good idea to check the `Run -> Always Run Last Launch` to make launches more predictable. 
 
