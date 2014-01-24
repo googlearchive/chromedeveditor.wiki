@@ -1,8 +1,14 @@
 ### Prerequisites
 
-Spark is based on [Dart](https://www.dartlang.org/) - a new object-oriented programming language for writing scalable web apps and reusable libraries. You must install [Dart SDK](http://www.dartlang.org/tools/sdk/) in order to build and run Spark. One easy and highly recommended way to do that is to install the DEV channel of [Dart Editor](https://www.dartlang.org/tools/editor/), which is an excellent open-source IDE for editing, debugging, and running web applications based on Dart/HTML/CSS. *DO NOT* use the big "DOWNLOAD DART" buttons on that page: these are for the STABLE channel, which lags behind the DEV channel in terms of added features and bug fixes, including those in the included Dart SDK and Dartium; use the 32-bit and 64-bit links *under* the buttons.
+ 1. Install Dart SDK. Spark is based on [Dart](https://www.dartlang.org/) - a new object-oriented programming language for writing scalable web apps and reusable libraries. You must install [Dart SDK](http://www.dartlang.org/tools/sdk/) in order to build and run Spark. One easy and highly recommended way to do that is to install the DEV channel of [Dart Editor](https://www.dartlang.org/tools/editor/), which is an excellent open-source IDE for editing, debugging, and running web applications based on Dart/HTML/CSS. *DO NOT* use the big "DOWNLOAD DART" buttons on that page: these are for the STABLE channel, which lags behind the DEV channel in terms of added features and bug fixes, including those in the included Dart SDK and Dartium; use the 32-bit and 64-bit links *under* the buttons.
+ 2. Set the `DART_SDK` environment variable to point at your Dart SDK installation, and add SDK's bin directory to your PATH environment variable. For example, with bash on Mac or Linux:
+<pre>
+    export DART_SDK=/path/to/dart-sdk
+    PATH=$PATH:$DART_SDK/bin
+</pre>
+   Don't forget to re-source you environment configuration file or reboot your machine afterwards for the changes to take effect.
 
-##### Windows:
+##### Windows-specific:
 
 On Windows, we use the [7zip](http://www.7-zip.org/download.html) utility for archiving Spark (see below). That step is optional, but if you want to run it, you should install 7zip and add its installation directory (the default is "C:\Program Files\7-Zip") to your PATH environment variable.
 
@@ -34,7 +40,7 @@ For the `deploy` target:
  * A full copy of the app is made to `build/deploy`
  * A polymer deploy step is run on that copy, with the output going into `build/deploy-out`
  * `dart2js` is run on the results.
- * A fully polymerized, JavaScript compiled version of the app is available in `build/deploy-out`
+ * A fully polymerized, JavaScript compiled version of the app is available in `build/deploy-out/web`
 
 Similarly for the `deploy-test` target:
 
