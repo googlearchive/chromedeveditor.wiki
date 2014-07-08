@@ -8,6 +8,10 @@ Reproduction Steps:
 1.
 2.
 3.
+
+Expected behavior:
+
+Occurred:
 </pre>
 
 Thanks!
