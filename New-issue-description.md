@@ -1,6 +1,6 @@
 ### Filing an issue and asking new feature are always welcome!
 
-- To file an issue, please use this format. It will greatly helpful to ispect an issue.
+- To file an issue, please use this format. It will greatly helpful to analyze an issue.
 
 <pre>
 Version: (Kenneth, what is the frequency?)
