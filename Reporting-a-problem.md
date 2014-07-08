@@ -11,5 +11,5 @@ Reproduction Steps:
 
 Expected behavior:
 
-Occurred:
+Actual behavior:
 </pre>
