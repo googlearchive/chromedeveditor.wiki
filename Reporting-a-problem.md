@@ -1,4 +1,4 @@
-Thanks for the feedback! Please include the application version, operating system information, and reproduction steps when reporting an issue. This will help us triage and diagnose the problem.
+Thanks for the feedback! Please include the application version, operating system information, and reproduction steps when reporting an issue. This will help us triage and diagnose the problem. Thanks!
 
 <pre>
 Version: 
@@ -13,5 +13,3 @@ Expected behavior:
 
 Occurred:
 </pre>
-
-Thanks!
