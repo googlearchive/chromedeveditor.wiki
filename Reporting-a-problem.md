@@ -1,15 +1,16 @@
-<pre>
-OS version
-other details about the environment
+Thanks for the feedback! Please include the application version, operating system information, and reproduction steps when reporting an issue. This will help us triage and diagnose the problem. Thanks!
 
-Step to reproduce
+<pre>
+Version: 
+OS: 
+
+Reproduction Steps:
 1.
 2.
-3. 
-..
+3.
 
-Expected : 
+Expected behavior:
 
-But what is happening :  
+Actual behavior:
 
 </pre>
