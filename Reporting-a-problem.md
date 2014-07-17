@@ -4,7 +4,7 @@ Thanks for the feedback! Please include the application version, operating syste
 Version: 
 OS: 
 
-Reproduction Steps:
+Steps to reproduce:
 1.
 2.
 3.
