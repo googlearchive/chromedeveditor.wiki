@@ -1,5 +1,25 @@
 # Bug triage process
 
+# New process (as of 10/22/2014)
+
+## Goals
+
+* Ensure there are no "blind spots" wrt to incoming bugs that need to be addressed in the current milestone.
+
+## Tasks
+
+Each bug triage session:
+* Look at the list of bugs that 1) don't have a milestone and 2) where bug id > bug id of last bug looked at in the previous session
+* "Look" merely means "does this bug look serious enough we need to address it in the current milestone". We don't need to investigate deeply, or assign a label, milestone, etc.
+* As the end of the session, write down the last bug id looked at, so that the next session can restart where it left.
+
+Current bug id (as of 10/22/2014): 0
+
+
+***
+
+# Former process
+
 ## Goals
 
 * make sure all incoming issues are addressed
