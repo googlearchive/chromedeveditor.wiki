@@ -13,7 +13,7 @@ Each bug triage session:
 * "Look" merely means "does this bug look serious enough we need to address it in the current milestone". We don't need to investigate deeply, or assign a label, milestone, etc.
 * As the end of the session, write down the last bug id looked at, so that the next session can restart where it left.
 
-Current bug id (as of 10/22/2014): #3193
+Current bug id (as of 11/05/2014): #3699 
 
 Request to look at bugs with no milestone sorted from oldest to newest:
 
