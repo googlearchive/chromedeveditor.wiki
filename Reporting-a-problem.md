@@ -9,6 +9,8 @@ Steps to reproduce:
 2.
 3.
 
+Frequency: Always, Sometimes or Once.
+
 Expected behavior:
 
 Actual behavior:
