@@ -43,7 +43,7 @@ For the `deploy` target:
  * A fully polymerized, JavaScript compiled version of the app is available in `build/deploy-out/web`
 
 ##### Windows:
- * Use the `.\grind.cmd` batch file instead of the `grind` script. The build targets become, respectively, `./grind.cmd deploy` and `.grind.cmd deploy-test`.
+ * Use the `.\grind.cmd` batch file instead of the `grind` script.
 
 ### Archive (optional)
 
