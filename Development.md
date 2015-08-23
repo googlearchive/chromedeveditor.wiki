@@ -33,7 +33,7 @@ Anyway, the minimum required set of steps to launch Spark in Dart Editor are:
 
 ##### Linux and Mac:
 
-Building is done using the `./grind` script. We have two main build targets, `./grind deploy` and `./grind deploy-test`.
+Building is done using the `./grind` script. We have two main build targets, `./grind setup` and `./grind deploy`. You should run `./grind setup` whenever you start working on the project or whenever the dependencies are changed by you or somebody else in your updated version of the code (particularly whenever the pubspec.yaml changes).
 
 For the `deploy` target:
 
