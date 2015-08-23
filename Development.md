@@ -42,12 +42,6 @@ For the `deploy` target:
  * `dart2js` is run on the results.
  * A fully polymerized, JavaScript compiled version of the app is available in `build/deploy-out/web`
 
-Similarly for the `deploy-test` target:
-
- * App copied into `build/deploy-test`
- * Polymer deployed, and dart2js compiled, into `build/deploy-test-out`
- * That version of the app has our tests compiled in, and can test itself.
-
 ##### Windows:
  * Use the `.\grind.cmd` batch file instead of the `grind` script. The build targets become, respectively, `./grind.cmd deploy` and `.grind.cmd deploy-test`.
 
